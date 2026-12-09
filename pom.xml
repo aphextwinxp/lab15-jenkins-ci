@@ -18,6 +18,7 @@
     <test.groups></test.groups>
     <test.excluded>ui</test.excluded>
     <rerun.count>1</rerun.count>
+    <test.failure.ignore>true</test.failure.ignore>
     <sonar.projectKey>lab15-jenkins-ci</sonar.projectKey>
     <sonar.coverage.jacoco.xmlReportPaths>target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
   </properties>
@@ -59,7 +60,7 @@
           <groups>${test.groups}</groups>
           <excludedGroups>${test.excluded}</excludedGroups>
           <rerunFailingTestsCount>${rerun.count}</rerunFailingTestsCount>
-          <testFailureIgnore>true</testFailureIgnore>
+          <testFailureIgnore>${test.failure.ignore}</testFailureIgnore>
           <systemPropertyVariables>
             <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>
           </systemPropertyVariables>
